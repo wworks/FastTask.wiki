@@ -16,4 +16,4 @@
 4. Repeat this for the sub categories.  
 
 5. If you entered you (sub)categories and you pressed TAB it will run the .bat file in the task you entered.  
-6. The program will be open for input again.
+6. You're able to run another task.
