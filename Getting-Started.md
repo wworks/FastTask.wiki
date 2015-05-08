@@ -3,7 +3,8 @@
 1. Copy the FastTask folder to C:\ on your harddrive, this location is necessary for the program to run properly, you can change this but its pretty hard.  
 
 2. in the FastTask you can create your own folders(or task) like this  
-    C:\FastTask\maincat\asubcat\bsubcat\bsubcat.bat  
+    C:\FastTask\maincat\asubcat\bsubcat\bsubcat.bat 
+    C:\FastTask\maincat\asubcat\bsubcat\bsubcat.exe  
     **Some rules:**  
     foldernames must be 7 characters long.  
     The .bat file must be the same name as the folder it is in.  
