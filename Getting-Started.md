@@ -8,7 +8,7 @@
     foldernames must be 7 characters long.  
     The .bat file must be the same name as the folder it is in.  
 
-3. Click the starter.bat, this will start the program.
+3. Click the start.bat, this will start the program.
    You'll see the categories(or folders) listed. Type in the name of the category until there's only one left
    then press TAB. This will finish the category name for you and go to the subcategories of the category you
    just entered.  
