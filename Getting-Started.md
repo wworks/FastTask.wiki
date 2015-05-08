@@ -4,7 +4,7 @@
 
 2. in the FastTask you can create your own folders(or task) like this  
     C:\FastTask\maincat\asubcat\bsubcat\bsubcat.bat 
-    C:\FastTask\maincat\asubcat\bsubcat\bsubcat.exe  
+    C:\FastTask\maincat\asubcat\csubcat\csubcat.exe  
     **Some rules:**  
     foldernames must be 7 characters long.  
     The .bat file must be the same name as the folder it is in.  
